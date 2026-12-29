@@ -3,12 +3,16 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 ![ICLR 2026](https://img.shields.io/badge/ICLR%202026-Accepted-brightgreen)
 
-<img width="1250" height="381" alt="HRT_github drawio" src="https://github.com/user-attachments/assets/960330f3-685d-45f8-ae1a-e36ff83e5d68" />
-<br><br>
+[![How an HRT splits. A moving boundary changes the group of sample 61 three times. Watch the full video with English narration.](assets/hrt-split.gif)](https://hongyi-li-sz.github.io/assets/HRT-EN-narrated.mp4)
 
+<p align="center">
+  <a href="https://hongyi-li-sz.github.io/assets/HRT-EN-narrated.mp4"><strong>English narration (2:27)</strong></a> &nbsp; · &nbsp; <a href="https://hongyi-li-sz.github.io/assets/HRT-EN.mp4">Silent version</a>
+</p>
 
 **Official implementation** of **Hinge Regression Tree (HRT)** — an optimization-grounded **oblique, piecewise-linear tree** that learns each split by solving a **hinge (max/min) nonlinear least-squares** problem over two linear predictors, giving **ReLU-like expressivity** for **regression** and a **simple binary-classification extension** (fit on \{0,1\} targets; clip to [0,1] and threshold at 0.5).  
 (See the ICLR 2026 paper / OpenReview for details.)
+
+<img width="1250" height="381" alt="HRT learns a node split with damped Newton updates and grows a shallow oblique tree." src="https://github.com/user-attachments/assets/960330f3-685d-45f8-ae1a-e36ff83e5d68" />
 
 > **Companion project:** [HRT-Boost](https://github.com/Hongyi-Li-sz/HRT-Boost) extends HRT from a single oblique piecewise-linear tree to a boosted ensemble of HRT base learners.  
 > Use this repository for the original single-tree HRT reference implementation, and use **HRT-Boost** for the boosted compact tabular regression model.
